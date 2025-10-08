@@ -1,0 +1,10 @@
+fileignoreconfig:
+- filename: package-lock.json
+  checksum: bfbe7a3215b2367017ee311cf5930228408de6224e62f87020c0c7e6abe4a32a
+- filename: src/components/PetGrid.jsx
+  checksum: bbae2594e43d9a223db5ef83b2bf98fa0ff9472107358087eb68c9f715fe5115
+- filename: src/components/About.jsx
+  checksum: a7158b6f536fadc5461fd8b5b4d87748e0f9fef8508286f63a9b6449715b7c6f
+- filename: README.md
+  checksum: 15d53da9e7fa0449254715b687d45f6888d94892b85e9554a9b33890cef6b329
+version: "1.0"
